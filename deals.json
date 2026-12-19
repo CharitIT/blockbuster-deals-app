@@ -1,9 +1,85 @@
 {
   "channel": "Big Deals USA",
   "source": "https://blockbusterdeals.net",
-  "lastScan": "2026-12-18T20:53:00Z",
+  "lastScan": "2026-12-19T00:06:55Z",
   "nextScan": null,
   "offers": [
+    {
+      "id": "bbd-64846",
+      "store": "Amazon",
+      "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones – Blue",
+      "price": "$399",
+      "was": "$549",
+      "discount": "27% off",
+      "code": null,
+      "notes": null,
+      "link": "https://link.amazon/B08NHaCn0",
+      "page": "https://blockbusterdeals.net/product/apple-airpods-max-2-wireless-over-ear-headphones-blue/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/Untitled-design-150-300x300.png",
+      "category": "Amazon Deals",
+      "postedAt": "2026-12-18T21:08:24Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site",
+      "merchant": "Amazon"
+    },
+    {
+      "id": "bbd-64845",
+      "store": "Walmart",
+      "title": "3-Pack Men’s Fleece-Lined Full-Zip Hoodie (S-3XL)",
+      "price": "$29",
+      "was": "$79",
+      "discount": "63% off",
+      "code": null,
+      "notes": null,
+      "link": "https://mavely.app.link/lVtvYpMKY8b",
+      "page": "https://blockbusterdeals.net/product/3-pack-mens-fleece-lined-full-zip-hoodie-s-3xl/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/20261219_023719_0000-300x300.png",
+      "category": null,
+      "postedAt": "2026-12-18T21:07:44Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site",
+      "merchant": "Walmart"
+    },
+    {
+      "id": "bbd-64843",
+      "store": "Walmart",
+      "title": "U.S. Polo Assn. Men’s Classic Fit Performance Pique Polo Shirt, Amber Rust",
+      "price": "$6",
+      "was": "$19",
+      "discount": "68% off",
+      "code": null,
+      "notes": null,
+      "link": "https://mavely.app.link/jxJVNJFwT8b",
+      "page": "https://blockbusterdeals.net/product/u-s-polo-assn-mens-classic-fit-performance-pique-polo-shirt-amber-rust/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/Untitled-design-149-300x300.png",
+      "category": "Branded Deals",
+      "postedAt": "2026-12-18T21:06:03Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site",
+      "merchant": "Walmart"
+    },
+    {
+      "id": "bbd-64839",
+      "store": "Walmart",
+      "title": "Pokémon Pikachu 24-Inch Large Plush",
+      "price": "$25",
+      "was": "$49",
+      "discount": "49% off",
+      "code": null,
+      "notes": null,
+      "link": "https://mavely.app.link/NWrRga8HY8b",
+      "page": "https://blockbusterdeals.net/product/pokemon-pikachu-24-inch-large-plush/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/Untitled-design-148-300x300.png",
+      "category": "Branded Deals",
+      "postedAt": "2026-12-18T21:02:24Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site",
+      "merchant": "Walmart"
+    },
     {
       "id": "bbd-64836",
       "store": "Deal",
@@ -1054,79 +1130,6 @@
       "source": "site"
     },
     {
-      "id": "bbd-64702",
-      "store": "Amazon",
-      "title": "8 Pack Overnight Oats Containers with Lids, Large & Small Glass Mason Jars 16oz & 10 oz",
-      "price": "$14",
-      "was": "$18",
-      "discount": "22% off",
-      "code": null,
-      "notes": null,
-      "link": "https://link.amazon/B02gnKvJd",
-      "page": "https://blockbusterdeals.net/product/8-pack-overnight-oats-containers-with-lids-large-small-glass-mason-jars-16oz-10-oz/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/Black_20261217_223118_0000-300x300.png",
-      "category": "Amazon Deals",
-      "postedAt": "2026-12-17T17:03:37Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site",
-      "merchant": "Amazon"
-    },
-    {
-      "id": "bbd-64700",
-      "store": "Clothing",
-      "title": "Women’s Croft & Barrow® Henley Waffle Top & Flannel Pajama Bottoms Set",
-      "price": "$18",
-      "was": "$24",
-      "discount": "25% off",
-      "code": null,
-      "notes": null,
-      "link": "https://mavely.app.link/j1TWkbBIW8b",
-      "page": "https://blockbusterdeals.net/product/womens-croft-barrow-henley-waffle-top-flannel-pajama-bottoms-set/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/20261217_222932_0000-300x300.png",
-      "category": "Clothing",
-      "postedAt": "2026-12-17T17:00:00Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site"
-    },
-    {
-      "id": "bbd-64698",
-      "store": "Deal",
-      "title": "Adidas ADICOLOR CLASSIC BACKPACK Backpack with adjustable straps for everyday versatility.",
-      "price": "$13",
-      "was": "$38",
-      "discount": "66% off",
-      "code": null,
-      "notes": null,
-      "link": "https://mavely.app.link/hst8S78JW8b",
-      "page": "https://blockbusterdeals.net/product/adidas-adicolor-classic-backpack-backpack-with-adjustable-straps-for-everyday-versatility/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/20261217_221601_0000-300x300.png",
-      "category": null,
-      "postedAt": "2026-12-17T16:46:52Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site"
-    },
-    {
-      "id": "bbd-64696",
-      "store": "Deal",
-      "title": "The All Day Julienne Mini Cooler | 10 Can | 7.4 QT | 7.0 L",
-      "price": "$32",
-      "was": "$100",
-      "discount": "68% off",
-      "code": null,
-      "notes": null,
-      "link": "https://mavely.app.link/qGkFYKbGW8b",
-      "page": "https://blockbusterdeals.net/product/the-all-day-julienne-mini-cooler-10-can-7-4-qt-7-0-l/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/Untitled-design_20261217_215820_0000-300x300.png",
-      "category": null,
-      "postedAt": "2026-12-17T16:28:42Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site"
-    },
-    {
       "id": "curology-free-box-20260926",
       "store": "Curology",
       "title": "Free $96 Curology skincare box (11th Anniversary deal)",
@@ -1173,6 +1176,10 @@
     }
   ],
   "log": [
+    {
+      "at": "2026-12-19T00:06:55Z",
+      "text": "4 new offer(s): Apple AirPods Max 2 Wireless Over-Ear He, 3-Pack Men’s Fleece-Lined Full-Zip Hoodi, U.S. Polo Assn. Men’s Classic Fit Perfor"
+    },
     {
       "at": "2026-12-18T20:53:00Z",
       "text": "13 new offer(s): ADIDAS ADICOLOR CLASSIC BACKPACK, , PHNM Backpack"
@@ -1248,10 +1255,6 @@
     {
       "at": "2026-12-08T05:18:25Z",
       "text": "41 new offer(s): Charged Bandit Trail 4  Men’s Trail Runn, Bose SoundLink Micro Portable Bluetooth , Versace Eros for Men 3.4 oz Eau de Toile"
-    },
-    {
-      "at": "2026-12-07T16:21:35Z",
-      "text": "9 new offer(s): CAROTE 15-Piece Stainless Steel Cookware, U.S. Polo Assn. Women’s Ribbed Henley Lo, Damipow Hawaiian Shirt for Men Short Sle"
     }
   ]
 }
