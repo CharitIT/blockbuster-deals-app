@@ -1,12 +1,12 @@
 {
   "channel": "Big Deals USA",
   "source": "https://blockbusterdeals.net",
-  "lastScan": "2026-12-26T07:10:11Z",
+  "lastScan": "2026-12-26T14:12:57Z",
   "nextScan": null,
   "offers": [
     {
       "id": "bbd-65632",
-      "store": "Branded Deals",
+      "store": "Lululemon",
       "title": "Daily Multi-Pocket Mini Tote Bag 6.5L",
       "price": "$24",
       "was": "$38",
@@ -20,7 +20,8 @@
       "postedAt": "2026-12-26T02:57:08Z",
       "expiresAt": null,
       "status": "active",
-      "source": "site"
+      "source": "site",
+      "merchant": "Lululemon"
     },
     {
       "id": "bbd-65630",
@@ -118,7 +119,7 @@
     },
     {
       "id": "bbd-65620",
-      "store": "Handbags",
+      "store": "Lululemon",
       "title": "Daily Multi-Pocket Mini Tote Bag 6.5L",
       "price": "$24",
       "was": "$38",
@@ -132,7 +133,8 @@
       "postedAt": "2026-12-26T02:22:53Z",
       "expiresAt": null,
       "status": "active",
-      "source": "site"
+      "source": "site",
+      "merchant": "Lululemon"
     },
     {
       "id": "bbd-65618",
