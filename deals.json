@@ -1,9 +1,83 @@
 {
   "channel": "Big Deals USA",
   "source": "https://blockbusterdeals.net",
-  "lastScan": "2027-01-02T08:33:03Z",
+  "lastScan": "2027-01-02T15:48:27Z",
   "nextScan": null,
   "offers": [
+    {
+      "id": "bbd-66373",
+      "store": "Walmart",
+      "title": "GALAXHERO Nightstand Set of 2 with Charging Station and 2 Drawers, Wood Bedside Table End Table with Open Shelf for Bedroom, Living Room, Greige",
+      "price": "$89",
+      "was": "$152",
+      "discount": "41% off",
+      "code": null,
+      "notes": null,
+      "link": "https://mavely.app.link/U4nDdlGen9b",
+      "page": "https://blockbusterdeals.net/product/galaxhero-nightstand-set-of-2-with-charging-station-and-2-drawers-wood-bedside-table-end-table-with-open-shelf-for-bedroom-living-room-greige/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2027/01/Untitled-design-8-300x300.png",
+      "category": "Furniture",
+      "postedAt": "2027-01-02T15:37:16Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site",
+      "merchant": "Walmart"
+    },
+    {
+      "id": "bbd-66371",
+      "store": "Household and Kitchen",
+      "title": "Ninja Air Fryer Pro 4-in-1, 5 QT Capacity, Nonstick Basket & Crisper Plate",
+      "price": "$89",
+      "was": "$129",
+      "discount": "31% off",
+      "code": null,
+      "notes": null,
+      "link": "https://mavely.app.link/TDolQ5yen9b",
+      "page": "https://blockbusterdeals.net/product/ninja-air-fryer-pro-4-in-1-5-qt-capacity-nonstick-basket-crisper-plate-2/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2027/01/IMG_20270102_203211_411-300x300.jpg",
+      "category": "Household and Kitchen",
+      "postedAt": "2027-01-02T15:25:18Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site"
+    },
+    {
+      "id": "bbd-66368",
+      "store": "Walmart",
+      "title": "Walmart No Boundaries Short Sleeves Oversize 100% Cotton Tee, 180 GSM, Men’s Sizes XS~4XLT",
+      "price": "$3",
+      "was": null,
+      "discount": null,
+      "code": null,
+      "notes": null,
+      "link": "https://mavely.app.link/DI7Q2pXen9b",
+      "page": "https://blockbusterdeals.net/product/walmart-no-boundaries-short-sleeves-oversize-100-cotton-tee-180-gsm-mens-sizes-xs4xlt/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2027/01/InShot_20270102_204819299-300x300.jpg",
+      "category": "Clothing",
+      "postedAt": "2027-01-02T15:21:28Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site",
+      "merchant": "Walmart"
+    },
+    {
+      "id": "bbd-66365",
+      "store": "Branded Deals",
+      "title": "Galaxy 7 Running Shoes",
+      "price": "$30",
+      "was": "$60",
+      "discount": "50% off",
+      "code": null,
+      "notes": null,
+      "link": "https://mavely.app.link/ZPbDWshfn9b",
+      "page": "https://blockbusterdeals.net/product/galaxy-7-running-shoes-2/",
+      "image": "https://blockbusterdeals.net/wp-content/uploads/2027/01/Untitled-design-7-300x300.png",
+      "category": "Branded Deals",
+      "postedAt": "2027-01-02T15:11:49Z",
+      "expiresAt": null,
+      "status": "active",
+      "source": "site"
+    },
     {
       "id": "bbd-66363",
       "store": "Amazon",
@@ -1059,82 +1133,6 @@
       "merchant": "Walmart"
     },
     {
-      "id": "bbd-66219",
-      "store": "Walmart",
-      "title": "Sterilite Set of Ten (10) Tiny Totes, Extra-Small Stackable Plastic Storage Bins with Secure-Fit Lids",
-      "price": "$9",
-      "was": "$22",
-      "discount": "59% off",
-      "code": null,
-      "notes": null,
-      "link": "https://mavely.app.link/EtcGadJVj9b",
-      "page": "https://blockbusterdeals.net/product/sterilite-set-of-ten-10-tiny-totes-extra-small-stackable-plastic-storage-bins-with-secure-fit-lids/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/InShot_20261231_212211686-300x300.jpg",
-      "category": "Household and Kitchen",
-      "postedAt": "2026-12-31T15:55:39Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site",
-      "merchant": "Walmart"
-    },
-    {
-      "id": "bbd-66223",
-      "store": "Nike",
-      "title": "Run Swift 3 Men’s Road Running Shoes",
-      "price": "$51",
-      "was": "$85",
-      "discount": "40% off",
-      "code": null,
-      "notes": null,
-      "link": "https://mavely.app.link/WtGaAvDVj9b",
-      "page": "https://blockbusterdeals.net/product/run-swift-3-mens-road-running-shoes/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/Untitled-design-219-300x300.png",
-      "category": "Branded Deals",
-      "postedAt": "2026-12-31T15:50:28Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site",
-      "merchant": "Nike"
-    },
-    {
-      "id": "bbd-66221",
-      "store": "Wayfair",
-      "title": "Tramontina Utsava Tri-Ply Clad Stainless Steel Kadai with Lid",
-      "price": "$29",
-      "was": null,
-      "discount": null,
-      "code": null,
-      "notes": null,
-      "link": "https://mavely.app.link/HIOBTUuVj9b",
-      "page": "https://blockbusterdeals.net/product/tramontina-utsava-tri-ply-clad-stainless-steel-kadai-with-lid/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/IMG_20261231_203633_805-300x300.jpg",
-      "category": "Household and Kitchen",
-      "postedAt": "2026-12-31T15:38:08Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site",
-      "merchant": "Wayfair"
-    },
-    {
-      "id": "bbd-66217",
-      "store": "Walmart",
-      "title": "Athletic Works Women’s Bungee Slip On Sneakers, Wide Width Available",
-      "price": "$19",
-      "was": "$24",
-      "discount": "21% off",
-      "code": null,
-      "notes": null,
-      "link": "https://mavely.app.link/xfp3jVpVj9b",
-      "page": "https://blockbusterdeals.net/product/athletic-works-womens-bungee-slip-on-sneakers-wide-width-available-3/",
-      "image": "https://blockbusterdeals.net/wp-content/uploads/2026/12/InShot_20261231_205753788-1-300x300.jpg",
-      "category": "Shoes",
-      "postedAt": "2026-12-31T15:33:37Z",
-      "expiresAt": null,
-      "status": "active",
-      "source": "site",
-      "merchant": "Walmart"
-    },
-    {
       "id": "curology-free-box-20260926",
       "store": "Curology",
       "title": "Free $96 Curology skincare box (11th Anniversary deal)",
@@ -1181,6 +1179,10 @@
     }
   ],
   "log": [
+    {
+      "at": "2027-01-02T15:48:27Z",
+      "text": "4 new offer(s): GALAXHERO Nightstand Set of 2 with Charg, Ninja Air Fryer Pro 4-in-1, 5 QT Capacit, Walmart No Boundaries Short Sleeves Over"
+    },
     {
       "at": "2027-01-02T08:33:03Z",
       "text": "60 new offer(s): Coach Women’s Essential Card Holder Wall, PoKat 23″ Orange Table Lamps Decor for L, ADIDAS HYPERBOOST EPHR SHOES"
@@ -1256,10 +1258,6 @@
     {
       "at": "2026-12-27T15:40:17Z",
       "text": "7 new offer(s): AERCANA Espresso Machine 20 Bar, Compact, Michael Kors Merritt Small Signature Log, 7.5QT Air Fryer with Grill Pan, 2-in-1 A"
-    },
-    {
-      "at": "2026-12-27T08:38:06Z",
-      "text": "11 new offer(s): Lee Men’s Riker Chukka Boots, Tory Burch MILLER CLOUD SANDAL, Height-Adjustable Standing Desk"
     }
   ]
 }
